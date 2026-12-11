@@ -13,8 +13,7 @@ Currently pursuing a master's degree in <ins>**Computer Engineering**</ins> at K
 
 ## My interests:
 - Devops
-- Finance related project (e.g, Portfolio Optimizer)
-- Graphical programming and Simulation
+- Computer graphics and Simulation
 
 ## Education
 - **KMUTT** - MSc Computer Engineering (2026-present)
