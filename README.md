@@ -1,7 +1,7 @@
 # Hi! I'm Software Engineer based in Thailand.
-I graduated from KMUTT with a BEng in Production Engineering. However, I found that solving problems with programming is more my style.
+I graduated from KMUTT with a BEng in Production Engineering. However, I found that solving problems with programming is more preferable.
 
-Currently pursuing a master's degree in <ins>**Computer Engineering**</ins> at KMUTT.
+I currently pursue a master's degree in <ins>**computer engineering**</ins> at KMUTT.
 
 ## My current tech stack:
 - React + TypeScript/JavaScript + Vite
@@ -11,18 +11,14 @@ Currently pursuing a master's degree in <ins>**Computer Engineering**</ins> at K
 - Go (My most preferred language, fast and simple)
 - GDScript (Game development interests me, so I'm leaning a bit on that)
 
-## My interests:
-- Devops
-- Computer graphics and Simulation
-
 ## Education
 - **KMUTT** - MSc Computer Engineering (2026-present)
 - **KMUTT** - BEng Production Engineering (2021-2025)
 - **Suankularb Wittayalai School** - English Program (2018-2021)
 
 ## Awards
-- 2nd place in Project Contest for Sustainable Future - Engineering Expo 2025 (hosted by the Engineering Institute of Thailand)
-- 3rd place in Sustainable Bioeconomy and Smart Healthcare - KMUTT Project Day 2025
+- **2nd place** in Project Contest for Sustainable Future - *Engineering Expo 2025* (hosted by the Engineering Institute of Thailand)
+- **3rd place** in Sustainable Bioeconomy and Smart Healthcare - *KMUTT Project Day 2025*
 
 <!--
 **dwisarut/dwisarut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
